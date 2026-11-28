@@ -4,7 +4,7 @@ import (
 	"fmt"
 
 	bfp "github.com/Depado/bfplus"
-	"github.com/alecthomas/chroma/v2/formatters/html"
+	"github.com/alecthomas/chroma/v3/formatters/html"
 	bf "github.com/russross/blackfriday/v2"
 )
 

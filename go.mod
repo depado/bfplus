@@ -2,7 +2,7 @@ module github.com/Depado/bfplus
 
 go 1.26
 
-toolchain go1.27.4
+toolchain go1.27.5
 
 require (
 	github.com/alecthomas/chroma/v3 v3.1.0
